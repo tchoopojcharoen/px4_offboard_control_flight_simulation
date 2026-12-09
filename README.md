@@ -353,6 +353,20 @@ against the same `px4_flight_manager` with no changes to the manager at all.
   need to do this once per PX4-Autopilot build, not once per launch.
   SITL-only workaround — do not use on real hardware.
 
+## Hover nodes and the Q-ball
+
+`px4_flight_manager` also has four nodes for hovering without the flight manager:
+
+| Node | Purpose |
+|---|---|
+| `arm_disarm` | Arm and disarm PX4 through ROS 2 services. |
+| `baro_hover` | Take off, hover and land on barometer height alone. |
+| `mocap_to_px4` | Send a motion capture pose to PX4 as external vision. |
+| `position_hover` | Take off, hold the takeoff point and land, with a position source such as `mocap_to_px4`. |
+
+Their usage, and the setup notes for the lab's Q-ball quadrotor and its Raspberry Pi
+companion computer, are in [`docs/`](docs/index.md).
+
 ## License
 
 Apache-2.0 — see [`LICENSE`](flight_controller/LICENSE) (same text in each

@@ -36,6 +36,10 @@ setup(
     entry_points={
         'console_scripts': [
             'flight_manager = px4_flight_manager.flight_manager_node:main',
+            'baro_hover = px4_flight_manager.baro_hover_node:main',
+            'arm_disarm = px4_flight_manager.arm_disarm_node:main',
+            'position_hover = px4_flight_manager.position_hover_node:main',
+            'mocap_to_px4 = px4_flight_manager.mocap_to_px4_node:main',
         ],
     },
 )
